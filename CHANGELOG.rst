@@ -2,14 +2,44 @@
 Changelog for package libyaml_vendor
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-1.6.4 (2026-06-02)
+1.9.1 (2026-12-23)
 ------------------
-* Remove CODEOWNERS and mirror-rolling-to-master workflow. (`#65 <https://github.com/ros2/libyaml_vendor/issues/65>`_) (`#66 <https://github.com/ros2/libyaml_vendor/issues/66>`_)
-  They are both outdated, and both no longer serving their
-  intended purpose.
-  (cherry picked from commit 855754620fd05bdc7601d464958522b395435f3c)
-  Co-authored-by: Chris Lalancette <clalancette@gmail.com>
-* Contributors: mergify[bot]
+* Remove custom ament_cppcheck usage. (`#70 <https://github.com/ros2/libyaml_vendor/issues/70>`_)
+  ament_cppcheck has been effectively dead since 2022, when it was disabled for
+  the 2.x versions having very long scan times.  We haven't seemed to miss it
+  in the intervening 4 years, so I think it is time to stop using it at all.
+  Remove the custom ament_cppcheck setup in this repository.
+* Use the SPDX identifier Apache-2.0 in package.xml license tags (`#69 <https://github.com/ros2/libyaml_vendor/issues/69>`_)
+  The <license> tags spelled the license as prose ("Apache License 2.0",
+  "Apache 2.0"). Use the SPDX identifier instead so the declaration can be
+  matched mechanically. The license itself does not change.
+  Assisted-by: Claude Code:claude-opus-5 [git, gh]
+* use C++ 20 in default. (`#68 <https://github.com/ros2/libyaml_vendor/issues/68>`_)
+  Co-authored-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>
+* Contributors: Chris Lalancette, Michael Carroll, Tomoya Fujita
+
+1.9.0 (2026-05-06)
+------------------
+
+1.8.1 (2026-04-14)
+------------------
+
+* Replace ament_vendor with cmake module (`#67 <https://github.com/ros2/libyaml_vendor/issues/67>`_)
+
+* Contributors: Alejandro Hernández Cordero
+
+1.8.0 (2025-04-25)
+------------------
+* Remove CODEOWNERS and mirror-rolling-to-master workflow. (`#65 <https://github.com/ros2/libyaml_vendor/issues/65>`_)
+* Contributors: Chris Lalancette
+
+1.7.1 (2024-11-20)
+------------------
+* Only set CRT_SECURE_NO_WARNINGS if it hasn't already been set. (`#64 <https://github.com/ros2/libyaml_vendor/issues/64>`_)
+* Contributors: Chris Lalancette
+
+1.7.0 (2024-04-26)
+------------------
 
 1.6.3 (2024-04-16)
 ------------------
