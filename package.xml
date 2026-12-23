@@ -4,12 +4,12 @@
   schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="2">
   <name>libyaml_vendor</name>
-  <version>1.9.0</version>
+  <version>1.9.1</version>
   <description>Exports a custom CMake module to find libyaml.</description>
 
   <maintainer email="alejandro@openrobotics.org">Alejandro Hernandez</maintainer>
 
-  <license>Apache License 2.0</license>  <!-- the contents of this package are Apache 2.0 -->
+  <license>Apache-2.0</license>  <!-- the contents of this package are Apache 2.0 -->
   <license>MIT</license>  <!-- libyaml is MIT -->
 
   <url type="website">https://github.com/yaml/libyaml</url>
@@ -28,6 +28,7 @@
   <build_export_depend>libyaml-dev</build_export_depend>
 
   <test_depend>ament_cmake_gtest</test_depend>
+  <test_depend>ament_cmake_ros_core</test_depend>
   <test_depend>ament_lint_auto</test_depend>
   <test_depend>ament_lint_common</test_depend>
   <test_depend>libyaml-dev</test_depend>
