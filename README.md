@@ -1,3 +1,26 @@
+## libyaml_vendor (rolling) - 1.9.1-1
+
+The packages in the `libyaml_vendor` repository were released into the `rolling` distro by running `/usr/bin/bloom-release -r rolling -t rolling -y --no-web --override-release-repository-push-url https://github.com/ros2-gbp/libyaml_vendor-release.git libyaml_vendor` on `Wed, 23 Dec 2026 19:29:44 -0000`
+
+The `libyaml_vendor` package was released.
+
+Version of package(s) in repository `libyaml_vendor`:
+
+- upstream repository: https://github.com/ros2/libyaml_vendor.git
+- release repository: https://github.com/ros2-gbp/libyaml_vendor-release.git
+- rosdistro version: `1.9.0-1`
+- old version: `1.9.0-1`
+- new version: `1.9.1-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.27.0`
+- rosdistro version: `1.1.0`
+- vcstools version: `0.1.42`
+
+
 ## libyaml_vendor (jazzy) - 1.6.4-2
 
 The packages in the `libyaml_vendor` repository were released into the `jazzy` distro by running `/usr/bin/bloom-release --track jazzy --rosdistro jazzy libyaml_vendor` on `Tue, 02 Jun 2026 06:15:21 -0000`
